@@ -180,6 +180,7 @@ const LEGENDARY_TANKS = [
   'ussr:R239_ST_Molot_02',
   'germany:G194_E_50_GT_Alkett_Prod_02',
   'france:F133_Projet_57_Ampere',
+  'ussr:R250_NST_130',
   'ussr:R250_NST_130_03',
 ]
 
