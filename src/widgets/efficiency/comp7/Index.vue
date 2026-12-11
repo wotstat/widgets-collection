@@ -129,6 +129,7 @@ function getArenaName(id: number) {
 
   return fullName
     .replace('(новогодняя)', 'НГ')
+    .replace('(новогодний)', 'НГ')
 }
 
 const targetProps = computed<Omit<Props, 'hideIcon' | 'showStatistics'>>(() => {
